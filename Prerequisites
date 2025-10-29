@@ -1,0 +1,4 @@
+Python 3.12+
+Docker (for easy deploy)
+API keys: Exchanges (Binance/etc.), OpenAI/Groq, CoinGecko (free), X API (for sentiment)
+
